@@ -1,3 +1,5 @@
+**[Research Hound on BuildForPeople](https://buildforpeople.dev/p/research-hound)** is the main page for this project: what it does, who it is for and how to get it.
+
 <p align="center">
   <a href="https://alveeerahman.github.io/research-hound/"><img src="docs/assets/icon.png" alt="Research Hound" width="128" height="128"></a>
 </p>
