@@ -15,7 +15,7 @@
     <text x="86" y="310" font-size="82" font-weight="700" fill="#f8fafc">Research Hound</text>
     <text x="86" y="386" font-size="38" font-weight="500" fill="#34d399">A scientific research workflow</text>
     <text x="86" y="440" font-size="38" font-weight="500" fill="#34d399">for Claude Code</text>
-    <text x="86" y="524" font-size="27" fill="#94a3b8">Six stages · 23 runnable scripts · citation verification · claim audits</text>
+    <text x="86" y="524" font-size="27" fill="#94a3b8">Five stages · 21 runnable scripts · citation verification · claim audits</text>
     <text x="86" y="576" font-size="25" fill="#64748b">github.com/AlveeeRahman/research-hound</text>
   </g>
 </svg>
